@@ -1,0 +1,24 @@
+{
+    "version": "1.7.5",
+    "description": "Ultra-lightweight (~185 KB) native Windows Graphics Capture CLI, cross-session named-pipe IPC & MCP stdio server for AI agents",
+    "homepage": "https://github.com/vusiif/wgc-cli",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/vusiif/wgc-cli/releases/download/v1.7.5/wgccli.exe",
+            "hash": "b82751a527740447a6d543150deb2617d841979ee59a21d106f4057f60ed49d6"
+        }
+    },
+    "bin": "wgccli.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/vusiif/wgc-cli/releases/download/v$version/wgccli.exe",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}
