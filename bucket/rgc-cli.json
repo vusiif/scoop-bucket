@@ -1,12 +1,12 @@
 {
-    "version": "2.13.1",
+    "version": "2.13.3",
     "description": "Fast, pure-Rust cross-platform screen capture CLI, persistent stdio pipe, and MCP server for humans and AI agents",
     "homepage": "https://github.com/vusiif/rgc-cli",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vusiif/rgc-cli/releases/download/v2.13.1/rgc-cli-windows-x86_64.zip",
-            "hash": "149b58af21ead62f678cbf1402ff7dad5573ab3f650ba670d88c9c12447ef8c4"
+            "url": "https://github.com/vusiif/rgc-cli/releases/download/v2.13.3/rgc-cli-windows-x86_64.zip",
+            "hash": "6b18e5ff02cce31377ca79165070daf2cfd3c325591b718f19c569e0c8513158"
         }
     },
     "bin": "rgc-cli.exe",
